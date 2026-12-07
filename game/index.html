@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLOODLIGHT DERBY — night soccer under the lights</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #060a18; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: 1280px; height: 720px; position: relative; }
+  canvas { width: 1280px; height: 720px; display: block; cursor: crosshair; }
+  #help {
+    position: absolute; left: 14px; top: 640px; color: rgba(240,234,216,0.0);
+    font: 700 12px Verdana, sans-serif; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Floodlight Derby soccer game"></canvas>
+  <div id="help">Floodlight Derby</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
